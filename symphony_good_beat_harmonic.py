@@ -81,7 +81,7 @@ for note, units, beat in melody:
     pcm.extend(generate_note(note, units, beat))
 
 # 写入 WAV 文件
-with wave.open("symphony_good_beat_harmonic.wav", "wb") as wav:
+with wave.open("symphony_good_beat_harmonic_2.wav", "wb") as wav:
     wav.setnchannels(CHANNELS)
     wav.setsampwidth(BIT_DEPTH // 8)
     wav.setframerate(SAMPLE_RATE)
