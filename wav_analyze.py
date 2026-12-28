@@ -710,12 +710,12 @@ print(np.round(np.array(levels_g) / levels_g[0], 4))
 
 # 换一段事先不知道频率的录音
 
-fs_v, voice, ch_v, enc_v = read_wav(audio / "front-left.wav")
+fs_v, voice, ch_v, enc_v = read_wav(audio / "robin.wav")
 print(enc_v, fs_v, ch_v, len(voice))
 tv, fv, av, wv, hv, fft_v = short_time(voice, fs_v, upper=8000)
 regions = [(0.08, 0.18), (0.36, 0.46), (0.56, 0.66), (0.80, 0.90)]
 fig, (a, b) = plt.subplots(2, 1, figsize=(10, 5.7), sharex=True,
-                           layout="constrained", gridspec_kw={"height_ratios": [1, 2]})
+                            layout="constrained", gridspec_kw={"height_ratios": [1, 2]})
 
 # 绘制语音波形
 a.plot(np.arange(len(voice)) / fs_v, voice, color=BLUE, lw=0.65)
